@@ -1,0 +1,41 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+}
+
+#card {
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 350px;
+    padding: 20px;
+    background: #1c1c1c;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #0ff;
+}
+
+.big {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    background: #0ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:active {
+    background: #0cc;
+}
+
+#msg {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #0ff;
+}

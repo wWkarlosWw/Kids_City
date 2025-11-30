@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Usuario</title>
+    <link rel="stylesheet" href="dashboard_usuario.css">   
+</head>
+<body>
+
+    <h1>Bienvenido</h1>
+    <div id="nombre_user" style="font-size:22px;"></div>
+
+    <div id="card">
+        <div>Saldo:</div>
+        <div class="big" id="saldo">0 Bs</div>
+
+        <div>Tiempo actual:</div>
+        <div class="big" id="timer">00:00:00</div>
+
+        <button onclick="recoger()">Recoger (Pausar 5 min)</button>
+    </div>
+
+    <div id="msg"></div>
+
+    <script src="js/dashboard_usuario.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Panel Parque</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="verificarLogin()">
+
+<div class="sidebar">
+    <h2>Panel</h2>
+
+    <a href="pages/usuarios.html">Usuarios</a>
+    <a href="pages/tarjetas.html">Vincular Tarjeta</a>
+    <a href="pages/recargas.html">Recargas</a>
+    <a href="pages/config.html">Configuración</a>
+    <a href="pages/rfid.html">Simulación RFID</a>
+    <a href="pages/turnos.html">Turnos del día</a>
+    <a href="#" onclick="logout()" class="logout">Salir</a>
+</div>
+
+<div class="content">
+    <h1>Bienvenido administrador</h1>
+    <p>Seleccione una opción del menú de la izquierda.</p>
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>

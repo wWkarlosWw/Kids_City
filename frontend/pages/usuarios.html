@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Usuarios</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body onload="verificarLogin()">
+
+<div class="sidebar">
+    <h2>Panel</h2>
+    <a href="usuarios.html">Usuarios</a>
+    <a href="tarjetas.html">Vincular Tarjeta</a>
+    <a href="recargas.html">Recargas</a>
+    <a href="config.html">Configuración</a>
+    <a href="rfid.html">Simulación RFID</a>
+    <a href="turnos.html">Turnos del día</a>
+    <a href="#" onclick="logout()" class="logout">Salir</a>
+</div>
+
+<div class="content">
+
+    <h1>Usuarios</h1>
+
+    <div class="card">
+        <h2>Crear Usuario</h2>
+        <input id="nombre" placeholder="Nombre">
+        <input id="pin" placeholder="PIN">
+        <button onclick="crearUsuario()">Crear</button>
+        <div id="res"></div>
+    </div>
+    <div class="card"> <h2>Crear Usuario</h2> <input id="nombre" placeholder="Nombre completo"> <input id="pin" placeholder="CI / PIN"> <button onclick="crearUsuario()">Crear</button> <div id="res"></div> </div> <div class="card"> <h2>Buscar Usuarios</h2> <input id="buscar" onkeyup="buscarUsuario()" placeholder="Buscar por nombre o CI"> <div id="resultados"></div> </div> <div class="card"> <h2>Lista de Usuarios</h2> <div id="listar"></div> </div>
+
+</div>
+
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/usuarios.js"></script>
+
+</body>
+</html>
