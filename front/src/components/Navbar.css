@@ -1,0 +1,57 @@
+@keyframes rotacion-infinita{
+  from{
+    transform: rotate(0deg);
+  }
+  to{
+    transform: rotate(360deg);
+  }
+}
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 1rem 2rem; 
+    background-color: #333; 
+    color: white;
+    position: sticky; 
+    top: 0;
+  }
+  
+  .navbar-logo img {
+    height: 100px;  
+    width: auto;   
+    display: block;
+    animation: rotacion-infinita 25s linear infinite;
+  }
+
+  .navbar-links {
+    display: flex; 
+    list-style: none; 
+    gap: 20px; 
+  }
+  
+  .navbar-links a {
+    text-decoration: none; 
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+    align-items: left;
+  }
+  
+  .navbar-links a:hover {
+    color: #646cff; 
+  }
+  
+  .navbar-btn {
+    padding: 0.5rem 1rem;
+    background-color: #646cff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .navbar-btn:hover {
+    background-color: #535bf2;
+  }
